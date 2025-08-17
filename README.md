@@ -4,7 +4,6 @@ A clean, reproducible template for a churn prediction project. Includes:
 - `notebooks/01_churn_pipeline.ipynb` for EDA → preprocessing → baseline models
 - `src/churn/` Python package with training & inference scripts
 - `app/main.py` FastAPI service for online predictions
-- Dockerfile to containerize the API
 - Basic tests
 
 ## Quickstart
@@ -47,12 +46,6 @@ streamlit run dashboard/app.py
 
 ### Notebook
 Open `notebooks/01_churn_pipeline.ipynb` and run top‑to‑bottom. If `data/churn.csv` is missing, the notebook can generate synthetic data automatically.
-
-### Docker (API only)
-```bash
-docker build -t churn-api .
-docker run -p 8000:8000 churn-api
-```
 
 
 ## Dashboard (Streamlit)
